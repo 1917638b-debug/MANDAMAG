@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>MANADA MAGAZINE</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MANADA es una plataforma editorial independiente de cultura visual, cine, arquitectura y ciudad." />
+
+  <!-- Tipografía -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/base.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon/favicon.png" />
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="/" class="brand">
+        <img src="assets/logos/manada-wordmark.png" alt="MANADA" />
+      </a>
+
+      <!-- Navegación desktop -->
+      <nav class="main-nav">
+        <a href="/art/">Art</a>
+        <a href="/film/">Film</a>
+        <a href="/design/">Design</a>
+        <a href="/fashion/">Fashion</a>
+        <a href="/music/">Music</a>
+        <a href="/sports/">Sports</a>
+        <a href="/morelia/">Morelia</a>
+        <a href="/faum/">FAUM</a>
+      </nav>
+
+      <!-- Botón menú mobile -->
+      <div class="menu-toggle" id="menuToggle">☰</div>
+
+    </div>
+
+    <!-- Menú mobile desplegable -->
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="/art/">Art</a>
+      <a href="/film/">Film</a>
+      <a href="/design/">Design</a>
+      <a href="/fashion/">Fashion</a>
+      <a href="/music/">Music</a>
+      <a href="/sports/">Sports</a>
+      <a href="/morelia/">Morelia</a>
+      <a href="/faum/">FAUM</a>
+    </nav>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <main>
+
+    <section class="hero">
+      <img
+        src="assets/logos/manada-logo-primary.png"
+        alt="MANADA Magazine"
+        class="hero-logo"
+      />
+    </section>
+
+    <!-- ================= TRENDING ================= -->
+    <section class="trending">
+      <div class="section-header">
+        <h2>Trending</h2>
+      </div>
+
+      <div class="trending-grid">
+
+        <article class="trending-item">
+          <img src="assets/img/Eternity.jpg" alt="">
+          <h3>Proyección — Eternity</h3>
+          <p>12 de Febrero a las 17:00hrs en el Auditorio FAUM</p>
+          <a href="#" class="trending-link">Registrarse</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= CARTELERA ================= -->
+    <section class="cartelera">
+      <div class="section-header">
+        <h2>Cartelera</h2>
+      </div>
+
+      <div class="cartelera-list">
+
+        <div class="cartelera-item">
+          <span class="date">12 FEB</span>
+          <span class="title">Proyección — Eternity</span>
+          <span class="place">FAUM</span>
+        </div>
+
+        <div class="cartelera-item">
+          <span class="date">26 FEB</span>
+          <span class="title">Proyección — La La Land</span>
+          <span class="place">FAUM</span>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+
+    <div class="footer-inner">
+
+      <div class="footer-club">
+        <h4>Club MANADA</h4>
+        <p>
+          MANADA es una revista abierta.<br>
+          Si quieres escribir, editar o producir:
+        </p>
+        <a href="mailto:manadamag@gmail.com">manadamag@gmail.com</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="X">X</a>
+        <a href="#" aria-label="TikTok">TT</a>
+      </div>
+
+    </div>
+
+    <span class="footer-copy">© MANADA</span>
+
+  </footer>
+
+  <!-- ================= JS MENÚ ================= -->
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const mobileNav = document.getElementById('mobileNav');
+
+    toggle.addEventListener('click', () => {
+      mobileNav.classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>
